@@ -10,7 +10,7 @@ I am an IT support and data professional building toward AI engineering. I turn 
 
 I believe the next era of computing is wearable and voice-first. The phone screen will give way to an AI operating system you wear: glasses and a wrist device that let you talk, glance, and act without reaching for a phone. I am building early working pieces of that future here, starting with the concept and prototypes in [post-phone-os](https://github.com/SMcNealy/post-phone-os).
 
-## Featured project
+## Featured projects
 
 ### [predictive-revenue-engine](https://github.com/SMcNealy/predictive-revenue-engine)
 
