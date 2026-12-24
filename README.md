@@ -20,13 +20,33 @@ The post-phone era will be won by systems that respect attention. The winning in
 
 **McNealy Technologies** is my vehicle for building the post-phone era — from the operating-system concept down to applied machine intelligence that creates value today.
 
-### [post-phone-os](https://github.com/SMcNealy/post-phone-os) — the flagship
+### [post-phone-os](https://github.com/SMcNealy/post-phone-os) — the flagship: Perion OS
 
-The operating system after the smartphone: a wearable, voice-first AI system built around glasses and a wrist band. Concept and early prototypes, built in public. See the repository for the full architecture and roadmap.
+The operating system after the smartphone: a wearable, voice-first AI system built around glasses and a wrist band. Concept and early prototypes, built in public. See the repository for the full architecture, forward view, and roadmap.
 
 ### [predictive-revenue-engine](https://github.com/SMcNealy/predictive-revenue-engine) — applied machine intelligence
 
 Machine learning on real business data: sales forecasting for e-commerce planning and ad-spend optimization. The discipline behind the vision — models that have to be right, measured, and useful, not just impressive.
+
+## The Perion System
+
+The flagship has a name, and a complete product concept behind it:
+
+- **Perion OS** — the operating system after the smartphone.
+- **Perion Sight** — the glasses: glanceable information, and the system's eyes and ears in the world.
+- **Perion Loop** — the wrist band: quiet input, confirmation, and gestures, for acting without speaking aloud.
+- **Perion Mind** — the companion intelligence layer, running on-device for the immediate and private, and in the cloud for depth.
+- **Perion Recall** — the signature app: a spatial memory that records what you saw and heard, with your explicit capture on, and lets you ask about it later — "What was the name of the person I met this morning?" It only works when the computer is worn, not carried.
+
+Concept-stage target pricing, as set out in the post-phone-os repository: Perion Sight $749, Perion Loop $249, the Perion Bundle (Sight + Loop) $899, and Perion Mind $19/month or $190/year. No product is for sale — these are design targets for a premium-but-reachable system.
+
+## The Forward View: 10, 15, and 20 Years
+
+The forecast, in brief — the full version is in the post-phone-os repository:
+
+- **10 years — phone-assisted wearables:** Sight and Loop pair with the phone, which supplies heavy compute while the wearables supply the interface. People learn to ask instead of tap.
+- **15 years — the wearable becomes primary:** the phone fades to a pocket compute brick — battery, radio, and processor, carried, not looked at — as on-device AI handles most everyday requests.
+- **20 years — ambient intelligence:** intelligence woven into glasses, wrist, ear, and environment, with the wearable as your personal, private anchor to all of it. The screen does not come back; the interface stays invisible by design.
 
 ## The Architecture
 
