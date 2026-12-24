@@ -23,6 +23,7 @@ The post-phone era will be won by systems that respect attention. The winning in
 ### [post-phone-os](https://github.com/SMcNealy/post-phone-os) — the flagship: Perion OS
 
 The operating system after the smartphone: a wearable, voice-first AI system built around glasses and a wrist band. Concept and early prototypes, built in public. See the repository for the full architecture, forward view, and roadmap.
+- [Perion Sight](https://github.com/SMcNealy/perion-sight): the glasses. Ambient, glanceable, dismissible.
 
 ### [predictive-revenue-engine](https://github.com/SMcNealy/predictive-revenue-engine) — applied machine intelligence
 
