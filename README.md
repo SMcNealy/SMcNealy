@@ -24,6 +24,7 @@ The post-phone era will be won by systems that respect attention. The winning in
 
 The operating system after the smartphone: a wearable, voice-first AI system built around glasses and a wrist band. Concept and early prototypes, built in public. See the repository for the full architecture, forward view, and roadmap.
 - [Perion Sight](https://github.com/SMcNealy/perion-sight): the glasses. Ambient, glanceable, dismissible.
+-  [Perion Loop](https://github.com/SMcNealy/perion-loop): the wrist band. Quiet input, haptics, and the identity key.
 - [Perion Recall](https://github.com/SMcNealy/perion-recall): the signature spatial-memory app. Your life, searchable, phone-first.
 
 ### [predictive-revenue-engine](https://github.com/SMcNealy/predictive-revenue-engine) — applied machine intelligence
