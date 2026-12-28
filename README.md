@@ -27,6 +27,7 @@ The operating system after the smartphone: a wearable, voice-first AI system bui
 -  [Perion Loop](https://github.com/SMcNealy/perion-loop): the wrist band. Quiet input, haptics, and the identity key.
 - [Perion Mind](https://github.com/SMcNealy/perion-mind): the intelligence layer. Memory, context, and reasoning.
 - - [Perion Recall](https://github.com/SMcNealy/perion-recall): the signature spatial-memory app. Your life, searchable, phone-first.
+  - [Perion Voice](https://github.com/SMcNealy/perion-voice): the working voice-command prototype.
 
 ### [predictive-revenue-engine](https://github.com/SMcNealy/predictive-revenue-engine) — applied machine intelligence
 
