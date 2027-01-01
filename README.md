@@ -29,6 +29,7 @@ The operating system after the smartphone: a wearable, voice-first AI system bui
 - - [Perion Recall](https://github.com/SMcNealy/perion-recall): the signature spatial-memory app. Your life, searchable, phone-first.
   - [Perion Voice](https://github.com/SMcNealy/perion-voice): the working voice-command prototype.
   -  [Perion Gesture](https://github.com/SMcNealy/perion-gesture): the quiet language of the wrist: full gesture vocabulary, conflict rules, and accessibility for Perion Loop.
+  -   [Perion SDK](https://github.com/SMcNealy/perion-sdk): the developer platform. Build with intents and moments instead of screens.
 
 ### [predictive-revenue-engine](https://github.com/SMcNealy/predictive-revenue-engine) — applied machine intelligence
 
